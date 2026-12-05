@@ -32,6 +32,7 @@ list of individual components on or connected to the PCB
 - No clue what kind we are gonna use
 
 ### Hall Effect Sensors
+-HW-477 V0.2
 - Sense magnetic fields, used for sensing when syringe is at the top or bottom
 - Uses 1x3 pin connectors
 - Might be 5v power?
